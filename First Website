@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practical No. 1</title>
+</head>
+
+<body style="background-color:pink; color:black;">
+
+    <h1>My First Web Page</h1>
+    <hr>
+
+    <p><b>Name:</b> <i>Angad</i></p>
+    <p><b>Address:</b> Midtown Empire, Near D-Mart, Godrej Hill Kalyan West</p>
+    <p><b>Standard:</b> <i>11</i><sup>th</sup></p>
+
+</body>
+</html>
